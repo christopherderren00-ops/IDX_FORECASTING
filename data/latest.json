@@ -1,15 +1,11 @@
 {
-  "generated_at": "2026-11-30T22:48:50.569853+00:00",
+  "generated_at": "2026-12-02T07:08:16.958756+00:00",
   "source": "Yahoo Finance (yfinance)",
   "stocks": {
     "BBCA": {
       "name": "Bank Central Asia Tbk",
       "sector": "Perbankan",
       "series": [
-        {
-          "date": "2025-12-01",
-          "close": 7892
-        },
         {
           "date": "2025-12-02",
           "close": 7869
@@ -961,26 +957,30 @@
         {
           "date": "2026-11-30",
           "close": 5950
+        },
+        {
+          "date": "2026-12-01",
+          "close": 6075
+        },
+        {
+          "date": "2026-12-02",
+          "close": 6100
         }
       ],
       "fundamental": {
-        "pe": 12.3,
-        "pbv": 2.58,
-        "eps": 483,
+        "pe": 12.5,
+        "pbv": 2.64,
+        "eps": 489,
         "roe": 21.2,
         "der": null,
-        "div_yield": 635.0,
-        "mcap": "730.908T"
+        "div_yield": 685.0,
+        "mcap": "749.545T"
       }
     },
     "BBRI": {
       "name": "Bank Rakyat Indonesia Tbk",
       "sector": "Perbankan",
       "series": [
-        {
-          "date": "2025-12-01",
-          "close": 3322
-        },
         {
           "date": "2025-12-02",
           "close": 3358
@@ -1932,26 +1932,30 @@
         {
           "date": "2026-11-30",
           "close": 3070
+        },
+        {
+          "date": "2026-12-01",
+          "close": 3120
+        },
+        {
+          "date": "2026-12-02",
+          "close": 3120
         }
       ],
       "fundamental": {
         "pe": 7.3,
-        "pbv": 1.37,
-        "eps": 418,
+        "pbv": 1.39,
+        "eps": 429,
         "roe": 18.7,
         "der": null,
-        "div_yield": 1348.0,
-        "mcap": "462.570T"
+        "div_yield": 1340.0,
+        "mcap": "470.103T"
       }
     },
     "TLKM": {
       "name": "Telkom Indonesia Tbk",
       "sector": "Telekomunikasi",
       "series": [
-        {
-          "date": "2025-12-01",
-          "close": 3375
-        },
         {
           "date": "2025-12-02",
           "close": 3292
@@ -2903,26 +2907,30 @@
         {
           "date": "2026-11-30",
           "close": 2080
+        },
+        {
+          "date": "2026-12-01",
+          "close": 2160
+        },
+        {
+          "date": "2026-12-02",
+          "close": 2130
         }
       ],
       "fundamental": {
-        "pe": 12.7,
-        "pbv": 1.67,
+        "pe": 13.1,
+        "pbv": 1.71,
         "eps": 163,
         "roe": 16.3,
         "der": 0.56,
-        "div_yield": 1094.0,
-        "mcap": "204.813T"
+        "div_yield": 1033.0,
+        "mcap": "209.737T"
       }
     },
     "ASII": {
       "name": "Astra International Tbk",
       "sector": "Otomotif & Konglomerasi",
       "series": [
-        {
-          "date": "2025-12-01",
-          "close": 5945
-        },
         {
           "date": "2025-12-02",
           "close": 6178
@@ -3874,26 +3882,30 @@
         {
           "date": "2026-11-30",
           "close": 5750
+        },
+        {
+          "date": "2026-12-01",
+          "close": 5900
+        },
+        {
+          "date": "2026-12-02",
+          "close": 5800
         }
       ],
       "fundamental": {
-        "pe": 7.7,
-        "pbv": 0.96,
-        "eps": 746,
+        "pe": 7.6,
+        "pbv": 0.97,
+        "eps": 765,
         "roe": 11.6,
         "der": 0.39,
-        "div_yield": 678.0,
-        "mcap": "228.204T"
+        "div_yield": 661.0,
+        "mcap": "230.188T"
       }
     },
     "GOTO": {
       "name": "GoTo Gojek Tokopedia Tbk",
       "sector": "Teknologi",
       "series": [
-        {
-          "date": "2025-12-01",
-          "close": 67
-        },
         {
           "date": "2025-12-02",
           "close": 65
@@ -4845,16 +4857,24 @@
         {
           "date": "2026-11-30",
           "close": 26
+        },
+        {
+          "date": "2026-12-01",
+          "close": 26
+        },
+        {
+          "date": "2026-12-02",
+          "close": 27
         }
       ],
       "fundamental": {
-        "pe": 38.8,
-        "pbv": 0.84,
+        "pe": 40.3,
+        "pbv": 0.87,
         "eps": 1,
         "roe": 1.2,
         "der": 0.29,
         "div_yield": 0,
-        "mcap": "27.731T"
+        "mcap": "28.797T"
       }
     }
   }
