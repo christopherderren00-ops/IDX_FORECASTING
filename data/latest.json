@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:08:32.942037+00:00",
+  "generated_at": "2026-12-08T21:30:01.716140+00:00",
   "source": "Yahoo Finance (yfinance)",
   "stocks": {
     "BBCA": {
@@ -969,7 +969,7 @@
         "eps": 489,
         "roe": 21.2,
         "der": null,
-        "div_yield": 592.0,
+        "div_yield": 597.0,
         "mcap": "743.401T"
       }
     },
@@ -1935,13 +1935,13 @@
         }
       ],
       "fundamental": {
-        "pe": 7.3,
-        "pbv": 1.37,
-        "eps": 419,
+        "pe": 7.2,
+        "pbv": 1.34,
+        "eps": 422,
         "roe": 18.7,
         "der": null,
-        "div_yield": 1348.0,
-        "mcap": "464.076T"
+        "div_yield": 1357.0,
+        "mcap": "455.036T"
       }
     },
     "TLKM": {
@@ -2906,13 +2906,13 @@
         }
       ],
       "fundamental": {
-        "pe": 12.7,
-        "pbv": 1.67,
+        "pe": 12.9,
+        "pbv": 1.7,
         "eps": 163,
         "roe": 16.3,
         "der": 0.56,
-        "div_yield": 1053.0,
-        "mcap": "204.813T"
+        "div_yield": 1073.0,
+        "mcap": "207.767T"
       }
     },
     "ASII": {
@@ -3878,12 +3878,12 @@
       ],
       "fundamental": {
         "pe": 7.6,
-        "pbv": 0.94,
-        "eps": 739,
+        "pbv": 0.95,
+        "eps": 746,
         "roe": 11.6,
         "der": 0.39,
-        "div_yield": 684.0,
-        "mcap": "224.235T"
+        "div_yield": 690.0,
+        "mcap": "225.227T"
       }
     },
     "GOTO": {
@@ -4848,13 +4848,13 @@
         }
       ],
       "fundamental": {
-        "pe": 40.3,
-        "pbv": 0.87,
+        "pe": 38.8,
+        "pbv": 0.84,
         "eps": 1,
         "roe": 1.2,
         "der": 0.29,
         "div_yield": 0,
-        "mcap": "28.797T"
+        "mcap": "27.731T"
       }
     }
   }
