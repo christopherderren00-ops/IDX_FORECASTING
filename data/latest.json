@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:48:06.225650+00:00",
+  "generated_at": "2026-12-12T02:42:09.619494+00:00",
   "source": "Yahoo Finance (yfinance)",
   "stocks": {
     "BBCA": {
@@ -964,17 +964,17 @@
         },
         {
           "date": "2026-12-11",
-          "close": 5975
+          "close": 5900
         }
       ],
       "fundamental": {
-        "pe": 12.4,
-        "pbv": 2.59,
+        "pe": 12.2,
+        "pbv": 2.56,
         "eps": 483,
         "roe": 21.2,
         "der": null,
-        "div_yield": 614.0,
-        "mcap": "733.979T"
+        "div_yield": 599.0,
+        "mcap": "724.766T"
       }
     },
     "BBRI": {
@@ -1939,17 +1939,17 @@
         },
         {
           "date": "2026-12-11",
-          "close": 2960
+          "close": 2900
         }
       ],
       "fundamental": {
-        "pe": 7.0,
-        "pbv": 1.32,
-        "eps": 423,
+        "pe": 7.1,
+        "pbv": 1.29,
+        "eps": 407,
         "roe": 18.7,
         "der": null,
-        "div_yield": 1393.0,
-        "mcap": "445.995T"
+        "div_yield": 1389.0,
+        "mcap": "436.955T"
       }
     },
     "TLKM": {
@@ -2914,17 +2914,17 @@
         },
         {
           "date": "2026-12-11",
-          "close": 2070
+          "close": 2090
         }
       ],
       "fundamental": {
-        "pe": 12.7,
-        "pbv": 1.67,
+        "pe": 12.8,
+        "pbv": 1.68,
         "eps": 163,
         "roe": 16.3,
         "der": 0.56,
-        "div_yield": 1068.0,
-        "mcap": "203.828T"
+        "div_yield": 1058.0,
+        "mcap": "205.798T"
       }
     },
     "ASII": {
@@ -3889,17 +3889,17 @@
         },
         {
           "date": "2026-12-11",
-          "close": 5600
+          "close": 5525
         }
       ],
       "fundamental": {
-        "pe": 7.4,
-        "pbv": 0.93,
-        "eps": 759,
+        "pe": 7.6,
+        "pbv": 0.92,
+        "eps": 726,
         "roe": 11.6,
         "der": 0.39,
-        "div_yield": 700.0,
-        "mcap": "222.251T"
+        "div_yield": 687.0,
+        "mcap": "219.274T"
       }
     },
     "GOTO": {
