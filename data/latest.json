@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:48:01.757670+00:00",
+  "generated_at": "2026-12-24T16:43:07.428276+00:00",
   "source": "Yahoo Finance (yfinance)",
   "stocks": {
     "BBCA": {
@@ -968,13 +968,13 @@
         }
       ],
       "fundamental": {
-        "pe": 12.3,
+        "pe": 12.2,
         "pbv": 2.58,
-        "eps": 483,
+        "eps": 489,
         "roe": 21.2,
         "der": null,
-        "div_yield": 604.0,
-        "mcap": "730.908T"
+        "div_yield": 607.0,
+        "mcap": "731.114T"
       }
     },
     "BBRI": {
@@ -1948,7 +1948,7 @@
         "eps": 422,
         "roe": 18.7,
         "der": null,
-        "div_yield": 1165.0,
+        "div_yield": 1157.0,
         "mcap": "450.516T"
       }
     },
@@ -2923,7 +2923,7 @@
         "eps": 163,
         "roe": 16.3,
         "der": 0.56,
-        "div_yield": 1033.0,
+        "div_yield": 1024.0,
         "mcap": "214.660T"
       }
     },
@@ -3898,7 +3898,7 @@
         "eps": 746,
         "roe": 11.6,
         "der": 0.39,
-        "div_yield": 696.0,
+        "div_yield": 690.0,
         "mcap": "224.235T"
       }
     },
