@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:43:07.428276+00:00",
+  "generated_at": "2026-12-25T16:44:23.806283+00:00",
   "source": "Yahoo Finance (yfinance)",
   "stocks": {
     "BBCA": {
@@ -968,13 +968,13 @@
         }
       ],
       "fundamental": {
-        "pe": 12.2,
+        "pe": 12.3,
         "pbv": 2.58,
-        "eps": 489,
+        "eps": 483,
         "roe": 21.2,
         "der": null,
         "div_yield": 607.0,
-        "mcap": "731.114T"
+        "mcap": "730.908T"
       }
     },
     "BBRI": {
