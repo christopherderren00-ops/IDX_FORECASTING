@@ -1,15 +1,11 @@
 {
-  "generated_at": "2026-12-29T17:28:31.772854+00:00",
+  "generated_at": "2026-12-30T21:10:15.505452+00:00",
   "source": "Yahoo Finance (yfinance)",
   "stocks": {
     "BBCA": {
       "name": "Bank Central Asia Tbk",
       "sector": "Perbankan",
       "series": [
-        {
-          "date": "2025-12-29",
-          "close": 7590
-        },
         {
           "date": "2025-12-30",
           "close": 7637
@@ -961,26 +957,26 @@
         {
           "date": "2026-12-28",
           "close": 6000
+        },
+        {
+          "date": "2026-12-29",
+          "close": 5975
         }
       ],
       "fundamental": {
-        "pe": 12.4,
-        "pbv": 2.59,
+        "pe": 12.5,
+        "pbv": 2.62,
         "eps": 483,
         "roe": 21.2,
         "der": null,
-        "div_yield": 602.0,
-        "mcap": "733.979T"
+        "div_yield": 604.0,
+        "mcap": "743.193T"
       }
     },
     "BBRI": {
       "name": "Bank Rakyat Indonesia Tbk",
       "sector": "Perbankan",
       "series": [
-        {
-          "date": "2025-12-29",
-          "close": 3422
-        },
         {
           "date": "2025-12-30",
           "close": 3438
@@ -1932,26 +1928,26 @@
         {
           "date": "2026-12-28",
           "close": 2980
+        },
+        {
+          "date": "2026-12-29",
+          "close": 3040
         }
       ],
       "fundamental": {
-        "pe": 7.2,
-        "pbv": 1.35,
+        "pe": 7.3,
+        "pbv": 1.36,
         "eps": 422,
         "roe": 18.7,
         "der": null,
-        "div_yield": 1161.0,
-        "mcap": "458.049T"
+        "div_yield": 1138.0,
+        "mcap": "461.063T"
       }
     },
     "TLKM": {
       "name": "Telkom Indonesia Tbk",
       "sector": "Telekomunikasi",
       "series": [
-        {
-          "date": "2025-12-29",
-          "close": 3227
-        },
         {
           "date": "2025-12-30",
           "close": 3218
@@ -2903,26 +2899,26 @@
         {
           "date": "2026-12-28",
           "close": 2140
+        },
+        {
+          "date": "2026-12-29",
+          "close": 2180
         }
       ],
       "fundamental": {
-        "pe": 13.4,
-        "pbv": 1.76,
+        "pe": 13.3,
+        "pbv": 1.75,
         "eps": 163,
         "roe": 16.3,
         "der": 0.56,
-        "div_yield": 1043.0,
-        "mcap": "214.660T"
+        "div_yield": 1024.0,
+        "mcap": "213.675T"
       }
     },
     "ASII": {
       "name": "Astra International Tbk",
       "sector": "Otomotif & Konglomerasi",
       "series": [
-        {
-          "date": "2025-12-29",
-          "close": 6225
-        },
         {
           "date": "2025-12-30",
           "close": 6248
@@ -3874,6 +3870,10 @@
         {
           "date": "2026-12-28",
           "close": 5675
+        },
+        {
+          "date": "2026-12-29",
+          "close": 5500
         }
       ],
       "fundamental": {
@@ -3882,18 +3882,14 @@
         "eps": 746,
         "roe": 11.6,
         "der": 0.39,
-        "div_yield": 687.0,
-        "mcap": "218.282T"
+        "div_yield": 709.0,
+        "mcap": "219.274T"
       }
     },
     "GOTO": {
       "name": "GoTo Gojek Tokopedia Tbk",
       "sector": "Teknologi",
       "series": [
-        {
-          "date": "2025-12-29",
-          "close": 64
-        },
         {
           "date": "2025-12-30",
           "close": 64
@@ -4844,6 +4840,10 @@
         },
         {
           "date": "2026-12-28",
+          "close": 25
+        },
+        {
+          "date": "2026-12-29",
           "close": 25
         }
       ],
